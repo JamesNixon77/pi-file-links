@@ -1,0 +1,40 @@
+{
+  "name": "pi-file-links",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Turn existing home-directory file paths in Pi assistant output into clickable file URLs.",
+  "author": "James Nixon",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-extension",
+    "file-links",
+    "terminal"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/file-links/index.ts"
+    ]
+  },
+  "files": [
+    "extensions/file-links",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=0.84.0"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "check": "node --experimental-strip-types --test tests/*.test.mjs"
+  }
+}
